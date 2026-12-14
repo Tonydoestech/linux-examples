@@ -5,6 +5,9 @@
 ## Goal
 Clone a Git repository and push a file to it to receive the password.
 
+## Commands You May Need
+`git`
+
 ## Commands Used
 | Command | Purpose |
 |---|---|

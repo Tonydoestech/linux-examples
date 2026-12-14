@@ -5,6 +5,9 @@
 ## Goal
 Clone a Git repository over SSH and find the password inside it.
 
+## Commands You May Need
+`git`
+
 ## Commands Used
 | Command | Purpose |
 |---|---|

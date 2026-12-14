@@ -5,6 +5,9 @@
 ## Goal
 A daemon on port 30002 returns the password when given the current password plus the correct 4-digit PIN.
 
+## Commands You May Need
+None listed for this level.
+
 ## Commands Used
 | Command | Purpose |
 |---|---|

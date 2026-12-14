@@ -5,6 +5,9 @@
 ## Goal
 Use the setuid binary in the home directory to read the next password.
 
+## Commands You May Need
+None listed for this level.
+
 ## Commands Used
 | Command | Purpose |
 |---|---|

@@ -5,6 +5,9 @@
 ## Goal
 The password is in `readme`, but `.bashrc` has been modified to log you out as soon as you connect.
 
+## Commands You May Need
+`ssh`, `ls`, `cat`
+
 ## Commands Used
 | Command | Purpose |
 |---|---|

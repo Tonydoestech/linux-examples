@@ -5,6 +5,9 @@
 ## Goal
 Clone a Git repository and check its other branches for the password.
 
+## Commands You May Need
+`git`
+
 ## Commands Used
 | Command | Purpose |
 |---|---|

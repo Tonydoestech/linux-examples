@@ -11,7 +11,7 @@ My walkthrough of [OverTheWire: Bandit](https://overthewire.org/wargames/bandit/
 | [Level 0](levels/level-00.md) | Connect to the game server `bandit.labs.overthewire.org` on port 2220 with SSH, as user `bandit0` (password `bandit0`). | ⬜ |
 | [Level 0 → 1](levels/level-01.md) | The password is stored in a file named `readme` in the home directory. | ⬜ |
 | [Level 1 → 2](levels/level-02.md) | The password is stored in a file named `-` in the home directory. | ⬜ |
-| [Level 2 → 3](levels/level-03.md) | The password is stored in a file whose name contains spaces, in the home directory. | ⬜ |
+| [Level 2 → 3](levels/level-03.md) | The password is stored in a file named `--spaces in this filename--` in the home directory. | ⬜ |
 | [Level 3 → 4](levels/level-04.md) | The password is stored in a hidden file inside the `inhere` directory. | ⬜ |
 | [Level 4 → 5](levels/level-05.md) | The password is stored in the only human-readable file inside the `inhere` directory. | ⬜ |
 | [Level 5 → 6](levels/level-06.md) | The password is in a file under `inhere` that is human-readable, 1033 bytes, and not executable. | ⬜ |

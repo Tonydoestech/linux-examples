@@ -5,6 +5,9 @@
 ## Goal
 The password is stored in a file named `-` in the home directory.
 
+## Commands You May Need
+`ls`, `cd`, `cat`, `file`, `du`, `find`
+
 ## Commands Used
 | Command | Purpose |
 |---|---|

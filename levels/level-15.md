@@ -5,6 +5,9 @@
 ## Goal
 Submit the current level's password to port 30000 on localhost.
 
+## Commands You May Need
+`ssh`, `telnet`, `nc`, `openssl`, `s_client`, `nmap`
+
 ## Commands Used
 | Command | Purpose |
 |---|---|
