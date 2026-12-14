@@ -5,6 +5,9 @@
 ## Goal
 Clone a Git repository and look beyond commits and branches (for example, tags) for the password.
 
+## Commands You May Need
+`git`
+
 ## Commands Used
 | Command | Purpose |
 |---|---|

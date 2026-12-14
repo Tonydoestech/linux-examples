@@ -5,6 +5,9 @@
 ## Goal
 Escape an "uppercase shell" that converts every command to capital letters.
 
+## Commands You May Need
+See the official page.
+
 ## Commands Used
 | Command | Purpose |
 |---|---|

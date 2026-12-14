@@ -5,6 +5,9 @@
 ## Goal
 A setuid binary connects to a port you choose, and returns the next password if it receives the current one.
 
+## Commands You May Need
+`ssh`, `nc`, `cat`, `bash`, `screen`, `tmux`, job control (`bg`, `fg`, `jobs`, `&`, `Ctrl+Z`)
+
 ## Commands Used
 | Command | Purpose |
 |---|---|

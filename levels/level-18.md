@@ -5,6 +5,9 @@
 ## Goal
 The password is the only line that changed between `passwords.old` and `passwords.new`.
 
+## Commands You May Need
+`cat`, `grep`, `ls`, `diff`
+
 ## Commands Used
 | Command | Purpose |
 |---|---|

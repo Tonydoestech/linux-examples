@@ -5,6 +5,9 @@
 ## Goal
 The password can only be read by `bandit14`; log in as that user with the provided private SSH key.
 
+## Commands You May Need
+`ssh`, `scp`, `umask`, `chmod`, `cat`, `nc`, `install`
+
 ## Commands Used
 | Command | Purpose |
 |---|---|

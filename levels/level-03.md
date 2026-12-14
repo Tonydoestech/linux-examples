@@ -3,7 +3,10 @@
 **Official page:** [https://overthewire.org/wargames/bandit/bandit3.html](https://overthewire.org/wargames/bandit/bandit3.html)
 
 ## Goal
-The password is stored in a file whose name contains spaces, in the home directory.
+The password is stored in a file named `--spaces in this filename--` in the home directory.
+
+## Commands You May Need
+`ls`, `cd`, `cat`, `file`, `du`, `find`
 
 ## Commands Used
 | Command | Purpose |

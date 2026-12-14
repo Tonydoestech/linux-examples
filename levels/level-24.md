@@ -5,6 +5,9 @@
 ## Goal
 A cron job runs scripts from a folder; write your own shell script to get the password.
 
+## Commands You May Need
+`chmod`, `cron`, `crontab`, crontab(5) (`man 5 crontab`)
+
 ## Commands Used
 | Command | Purpose |
 |---|---|

@@ -5,6 +5,9 @@
 ## Goal
 From inside the restricted session, get a working shell and read the next password.
 
+## Commands You May Need
+`ls`
+
 ## Commands Used
 | Command | Purpose |
 |---|---|

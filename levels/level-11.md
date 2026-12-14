@@ -5,6 +5,9 @@
 ## Goal
 `data.txt` contains base64-encoded data that holds the password.
 
+## Commands You May Need
+`grep`, `sort`, `uniq`, `strings`, `base64`, `tr`, `tar`, `gzip`, `bzip2`, `xxd`
+
 ## Commands Used
 | Command | Purpose |
 |---|---|

@@ -5,6 +5,9 @@
 ## Goal
 `data.txt` holds the password with every letter rotated 13 positions (ROT13).
 
+## Commands You May Need
+`grep`, `sort`, `uniq`, `strings`, `base64`, `tr`, `tar`, `gzip`, `bzip2`, `xxd`
+
 ## Commands Used
 | Command | Purpose |
 |---|---|

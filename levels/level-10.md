@@ -5,6 +5,9 @@
 ## Goal
 The password is in `data.txt`, one of the few human-readable strings, preceded by several `=` characters.
 
+## Commands You May Need
+`grep`, `sort`, `uniq`, `strings`, `base64`, `tr`, `tar`, `gzip`, `bzip2`, `xxd`
+
 ## Commands Used
 | Command | Purpose |
 |---|---|

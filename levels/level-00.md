@@ -5,6 +5,9 @@
 ## Goal
 Connect to the game server `bandit.labs.overthewire.org` on port 2220 with SSH, as user `bandit0` (password `bandit0`).
 
+## Commands You May Need
+`ssh`
+
 ## Commands Used
 | Command | Purpose |
 |---|---|

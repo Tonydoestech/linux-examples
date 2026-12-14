@@ -5,6 +5,9 @@
 ## Goal
 Logging in as `bandit26` does not give a Bash shell; find out which shell it uses and how to escape it.
 
+## Commands You May Need
+`ssh`, `cat`, `more`, `vi`, `ls`, `id`, `pwd`
+
 ## Commands Used
 | Command | Purpose |
 |---|---|

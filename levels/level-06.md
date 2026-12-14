@@ -5,6 +5,9 @@
 ## Goal
 The password is in a file under `inhere` that is human-readable, 1033 bytes, and not executable.
 
+## Commands You May Need
+`ls`, `cd`, `cat`, `file`, `du`, `find`
+
 ## Commands Used
 | Command | Purpose |
 |---|---|
