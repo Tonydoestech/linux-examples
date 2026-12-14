@@ -1,0 +1,17 @@
+# Level 8 → 9
+
+**Official page:** [https://overthewire.org/wargames/bandit/bandit9.html](https://overthewire.org/wargames/bandit/bandit9.html)
+
+## Goal
+The password is in `data.txt` and is the only line that appears exactly once.
+
+## Commands Used
+| Command | Purpose |
+|---|---|
+|  |  |
+
+## Approach
+<!-- What I tried, what failed, and what worked -->
+
+## What I Learned
+-

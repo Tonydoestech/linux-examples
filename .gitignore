@@ -1,0 +1,3 @@
+# Keep Bandit passwords out of the repo
+passwords.txt
+*.pass
